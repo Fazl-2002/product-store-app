@@ -27,4 +27,4 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
             33% { transform: translate(35px, -45px) scale(1.1); }
             66% { transform: translate(-25px, 35px) scale(0.9); }
           }
-        `})]})})}var Hs=ss({reducer:{cart:Is}}),Us=new ta;Yn.createRoot(document.getElementById(`root`)).render((0,j.jsx)(x.StrictMode,{children:(0,j.jsx)(hr,{store:Hs,children:(0,j.jsx)(ia,{client:Us,children:(0,j.jsx)($n,{children:(0,j.jsx)(Vs,{})})})})}));
+        `})]})})}var Hs=ss({reducer:{cart:Is}}),Us=new ta;Yn.createRoot(document.getElementById(`root`)).render((0,j.jsx)(x.StrictMode,{children:(0,j.jsx)(hr,{store:Hs,children:(0,j.jsx)(ia,{client:Us,children:(0,j.jsx)($n,{children:(0,j.jsx)(En,{basename:`/product-store-app`,children:(0,j.jsx)(Vs,{})})})})})}));
